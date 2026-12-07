@@ -1,3 +1,4 @@
+
 # EXP-6--Shift-Register
 # Design and Verification of a 4-bit Serial-In Parallel-Out (SIPO) Shift Register
 ## Aim
@@ -20,9 +21,11 @@ else Q <= {Q[2:0], sin};   // shift left, sin enters at LSB
 Serial output: sout = Q[3]   (the bit about to be shifted out)
 
 ## Design / RTL Program
+<img width="1917" height="1077" alt="Screenshot 2026-12-04 175341" src="https://github.com/user-attachments/assets/c33e0b15-1c76-4f16-bcc7-014922a53214" />
 
 Testbench Program
 
+<img width="1912" height="1075" alt="Screenshot 2026-12-04 175403" src="https://github.com/user-attachments/assets/e6aa676b-3a43-4ac3-a0e7-fd859f9b1189" />
 
 
 
@@ -83,6 +86,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ## Output
 
+<img width="1651" height="785" alt="Screenshot 2026-12-04 175906" src="https://github.com/user-attachments/assets/805c794a-d665-42a9-868f-67e0bea3f067" />
 
 
 ## Viva-Voce Questions
